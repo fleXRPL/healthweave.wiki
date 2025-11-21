@@ -6,6 +6,26 @@ Get HealthWeave running in under 5 minutes!
 
 - Node.js 18+ ([Download](https://nodejs.org/))
 - Docker Desktop ([Download](https://www.docker.com/products/docker-desktop))
+- Ollama ([Download](https://ollama.ai)) - For local AI model
+
+## Step 0: Install Ollama
+
+Ollama provides the local AI model used for document analysis in development.
+
+**Install Ollama:**
+```bash
+# macOS/Linux
+curl -fsSL https://ollama.ai/install.sh | sh
+
+# Or download from https://ollama.ai
+```
+
+**Pull the required model:**
+```bash
+ollama pull llama3.2
+```
+
+This downloads the Llama 3.2 model (~2GB). The first pull may take a few minutes.
 
 ## Step 1: Start LocalStack
 
@@ -71,11 +91,19 @@ docker-compose logs -f localstack
 
 - Check LocalStack is running: `docker-compose ps`
 - Verify port 4000 is available
+- Check Ollama is running: `ollama list`
 
 **Frontend errors?**
 
 - Check backend is running: `curl http://localhost:4000/health`
 - Check browser console for errors
+
+**Ollama not working?**
+
+- Verify Ollama is installed: `ollama --version`
+- Check Ollama service is running: `ollama list`
+- Ensure llama3.2 model is pulled: `ollama pull llama3.2`
+- Test Ollama: `ollama run llama3.2 "test"`
 
 ## Next Steps
 

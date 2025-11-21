@@ -31,6 +31,7 @@ Access the application:
 
 - **Node.js 18+** - [Download](https://nodejs.org/)
 - **Docker Desktop** - [Download](https://www.docker.com/products/docker-desktop)
+- **Ollama** - [Download](https://ollama.ai) - For local AI model
 - **Git** - For cloning the repository
 
 ## First Steps
@@ -42,15 +43,34 @@ Access the application:
    cd healthweave
    ```
 
-2. **Start LocalStack**
+2. **Install Ollama**
+
+   Ollama provides the local AI model (Llama 3.2) used for document analysis in development.
+
+   ```bash
+   # macOS/Linux - Install Ollama
+   curl -fsSL https://ollama.ai/install.sh | sh
+   
+   # Or download installer from https://ollama.ai
+   
+   # Pull the required model
+   ollama pull llama3.2
+   ```
+
+   The first model download may take a few minutes (~2GB). Verify installation:
+   ```bash
+   ollama list  # Should show llama3.2
+   ```
+
+3. **Start LocalStack**
 
    ```bash
    docker-compose up -d
    ```
 
-   This starts LocalStack which emulates AWS services locally. The first time may take a few minutes as it downloads the Mistral model.
+   This starts LocalStack which emulates AWS services locally. The first time may take a few minutes.
 
-3. **Install Dependencies**
+4. **Install Dependencies**
 
    ```bash
    # Backend
@@ -62,7 +82,7 @@ Access the application:
    npm install
    ```
 
-4. **Start Development Servers**
+5. **Start Development Servers**
 
    ```bash
    # Terminal 1 - Backend
@@ -74,7 +94,7 @@ Access the application:
    npm run dev
    ```
 
-5. **Test the Application**
+6. **Test the Application**
    - Open http://localhost:3000
    - Upload a test medical document (PDF, image, or text file)
    - Add optional patient context
@@ -95,9 +115,14 @@ Access the application:
 
 **Limitations:**
 
-- ⚠️ Uses Mistral model (not Claude)
+- ⚠️ Uses Ollama/Llama 3.2 model (not Claude)
 - ⚠️ Not HIPAA compliant (for development only)
 - ⚠️ Limited AWS service emulation
+
+**AI Model Flow:**
+1. Tries AWS Bedrock (via LocalStack) - usually unavailable
+2. Falls back to Anthropic API (if `ANTHROPIC_API_KEY` set)
+3. Falls back to Ollama (local Llama 3.2) - **This is what you'll use**
 
 **Configuration:**
 
@@ -163,9 +188,33 @@ docker-compose logs -f localstack
 
 If you see "Ollama is not running" errors:
 
-- Install Ollama from https://ollama.ai
-- Run: `ollama pull llama3.2`
-- Or use Anthropic API key as fallback
+**Install Ollama:**
+```bash
+# macOS/Linux
+curl -fsSL https://ollama.ai/install.sh | sh
+
+# Or download from https://ollama.ai
+```
+
+**Pull the model:**
+```bash
+ollama pull llama3.2
+```
+
+**Verify it's working:**
+```bash
+# Check Ollama is running
+ollama list
+
+# Test the model
+ollama run llama3.2 "Hello, can you analyze medical documents?"
+
+# Check Ollama service status
+# On macOS: Check Activity Monitor for "ollama" process
+# On Linux: systemctl status ollama (if installed as service)
+```
+
+**Alternative:** Set `ANTHROPIC_API_KEY` environment variable to use Anthropic API instead of Ollama.
 
 ## Next Steps
 
