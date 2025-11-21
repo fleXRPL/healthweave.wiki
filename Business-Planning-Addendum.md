@@ -656,12 +656,3 @@ HealthWeave represents a rare combination:
 **The question isn't "Can this work?" The founder's experience proves it works.**
 
 **The question is "How fast can we scale it?"**
-
----
-
-**Related Pages:**
-
-- **[Founder's Story](Founders-Story)** - Personal validation and credibility
-- **[Clinical Validation](Clinical-Validation)** - Detailed proof of concept results
-- **[Problem Statement](Problem-Statement)** - Market need and opportunity
-- **[Architecture Overview](Architecture)** - Technical capabilities

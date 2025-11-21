@@ -380,11 +380,3 @@ The founder's case provides compelling evidence that HealthWeave delivers:
 **This initial validation justifies broader deployment and formal clinical studies.**
 
 The fact that HealthWeave worked for the most complex case imaginable—its own founder's multi-system, high-stakes medical situation—demonstrates its potential to transform healthcare coordination for millions of patients.
-
----
-
-**Related Pages:**
-
-- **[Founder's Story](Founders-Story)** - The personal experience driving development
-- **[Problem Statement](Problem-Statement)** - Why healthcare needs this solution
-- **[Architecture Overview](Architecture)** - How the system achieves clinical synthesis

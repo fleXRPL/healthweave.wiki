@@ -227,10 +227,8 @@ Every feature, every design decision, every line of code comes from real experie
 
 ## About the Founder
 
-**Garot Conklin** is a Senior DevOps Manager at Baylor Genetics with 25+ years of technology leadership experience. As a BMI-affiliated composer and technologist, he brings creative problem-solving to healthcare innovation.
+**Garot Conklin** is a Senior DevOps Manager at Baylor Genetics with 25+ years of technology leadership experience. As a seasoned technologist with a passion for healthcare innovation, he brings creative problem-solving to healthcare innovation.
 
 His personal experience navigating CLL, liver disease, genetic mutations, and cardiac conditions drove him to build the tool he needed—and now believes every complex patient deserves.
 
 _"The best founders solve problems they've experienced themselves. I didn't just imagine what patients need—I lived it."_
-
----

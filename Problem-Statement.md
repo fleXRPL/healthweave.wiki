@@ -227,11 +227,3 @@ HealthWeave's development was validated through:
 We have the data. We have the specialists. What we're missing is comprehensive, intelligent synthesis that serves both patients and providers.
 
 **HealthWeave exists to fill that gap.**
-
----
-
-**Related Pages:**
-
-- **[Founder's Story](Founders-Story)** - The personal experience that drove HealthWeave's creation
-- **[Business Planning](Business-Planning)** - Market analysis and go-to-market strategy
-- **[Architecture Overview](Architecture)** - How HealthWeave solves this technically
