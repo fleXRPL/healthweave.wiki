@@ -1,6 +1,6 @@
 # HealthWeave Documentation
 
-![HealthWeave Logo](../logo/healthweave_logo_web.png)
+![HealthWeave Logo](https://raw.githubusercontent.com/fleXRPL/healthweave/main/logo/healthweave_logo_web.png)
 
 Welcome to the HealthWeave documentation. This AI-powered health data synthesis platform transforms patient medical documents into comprehensive, actionable clinical insights using advanced AI analysis.
 
