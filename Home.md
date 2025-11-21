@@ -4,6 +4,14 @@
 
 Welcome to the HealthWeave documentation. This AI-powered health data synthesis platform transforms patient medical documents into comprehensive, actionable clinical insights using advanced AI analysis.
 
+## Vision
+
+To empower patients and healthcare providers with intelligent health data synthesis that enables informed decision-making, improves care coordination, and sets patients up for success in managing their health journey.
+
+## Mission
+
+HealthWeave empowers personal advocacy by providing healthcare providers and patients with AI-powered tools that synthesize complex medical information into clear, actionable insights. We enable clinicians to deliver faster, more comprehensive care while giving patients the knowledge and understanding they need to actively participate in their healthcare decisions. Through advanced AI analysis and seamless integration, we transform fragmented health data into coherent clinical narratives that support better outcomes and set patients up for long-term health success.
+
 ## Quick Links
 
 - [Getting Started](Getting-Started)
@@ -11,6 +19,7 @@ Welcome to the HealthWeave documentation. This AI-powered health data synthesis 
 - [Configuration Guide](Configuration)
 - [Deployment Guide](Deployment)
 - [Operations Guide](Operations)
+- [Business Planning](Business-Planning)
 
 ## Project Overview
 

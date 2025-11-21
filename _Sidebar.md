@@ -30,3 +30,10 @@
 ### Development
 
 - [Contributing](Contributing)
+
+### Business
+
+- [Business Planning](Business-Planning)
+- [Value Proposition](Value-Proposition)
+- [Use Cases](Use-Cases)
+- [ROI Analysis](ROI-Analysis)
