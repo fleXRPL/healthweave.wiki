@@ -50,14 +50,15 @@ Access the application:
    ```bash
    # macOS/Linux - Install Ollama
    curl -fsSL https://ollama.ai/install.sh | sh
-   
+
    # Or download installer from https://ollama.ai
-   
+
    # Pull the required model
    ollama pull llama3.2
    ```
 
    The first model download may take a few minutes (~2GB). Verify installation:
+
    ```bash
    ollama list  # Should show llama3.2
    ```
@@ -120,6 +121,7 @@ Access the application:
 - ⚠️ Limited AWS service emulation
 
 **AI Model Flow:**
+
 1. Tries AWS Bedrock (via LocalStack) - usually unavailable
 2. Falls back to Anthropic API (if `ANTHROPIC_API_KEY` set)
 3. Falls back to Ollama (local Llama 3.2) - **This is what you'll use**
@@ -189,6 +191,7 @@ docker-compose logs -f localstack
 If you see "Ollama is not running" errors:
 
 **Install Ollama:**
+
 ```bash
 # macOS/Linux
 curl -fsSL https://ollama.ai/install.sh | sh
@@ -197,11 +200,13 @@ curl -fsSL https://ollama.ai/install.sh | sh
 ```
 
 **Pull the model:**
+
 ```bash
 ollama pull llama3.2
 ```
 
 **Verify it's working:**
+
 ```bash
 # Check Ollama is running
 ollama list

@@ -13,6 +13,7 @@ Get HealthWeave running in under 5 minutes!
 Ollama provides the local AI model used for document analysis in development.
 
 **Install Ollama:**
+
 ```bash
 # macOS/Linux
 curl -fsSL https://ollama.ai/install.sh | sh
@@ -21,6 +22,7 @@ curl -fsSL https://ollama.ai/install.sh | sh
 ```
 
 **Pull the required model:**
+
 ```bash
 ollama pull llama3.2
 ```

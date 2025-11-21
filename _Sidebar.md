@@ -6,6 +6,11 @@
 - [Getting Started](Getting-Started)
 - [MVP Definition](MVP-Definition)
 
+### About HealthWeave
+
+- [Problem Statement](Problem-Statement)
+- [Founder's Story](Founders-Story)
+
 ### Documentation
 
 - [Architecture](Architecture)
@@ -34,6 +39,8 @@
 ### Business
 
 - [Business Planning](Business-Planning)
+- [Business Planning Addendum](Business-Planning-Addendum)
 - [Value Proposition](Value-Proposition)
 - [Use Cases](Use-Cases)
 - [ROI Analysis](ROI-Analysis)
+- [Clinical Validation](Clinical-Validation)

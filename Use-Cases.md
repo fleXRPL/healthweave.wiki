@@ -7,11 +7,13 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Scenario
 
 **Patient Profile:**
+
 - 53-year-old male
 - Multiple chronic conditions: Congenital heart defect, MASH F3 liver disease, CLL
 - Documents from 5+ specialists over 6 months
 
 **Documents:**
+
 1. Cardiology: Echocardiogram, cardiac catheterization report
 2. Hepatology: Liver elastography, fibrosis scan
 3. Hematology: Complete blood count, flow cytometry
@@ -21,6 +23,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Traditional Process
 
 **Time Breakdown:**
+
 - Review each document: 5-10 minutes × 5 = 25-50 minutes
 - Correlate findings: 10-20 minutes
 - Identify patterns: 5-10 minutes
@@ -30,6 +33,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 55-105 minutes**
 
 **Challenges:**
+
 - Risk of missing correlations between specialties
 - Inconsistent analysis quality
 - Cognitive fatigue
@@ -38,6 +42,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### With HealthWeave
 
 **Process:**
+
 1. Upload all 5 documents (30 seconds)
 2. Add patient context (optional, 30 seconds)
 3. AI analysis (30 seconds)
@@ -46,6 +51,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 3-4 minutes**
 
 **Analysis Includes:**
+
 - Executive summary of all findings
 - Key findings organized by specialty
 - Clinical correlations across documents
@@ -53,6 +59,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 - Risk stratification
 
 **Value Delivered:**
+
 - **Time Saved: 51-101 minutes (95% reduction)**
 - **Cost Saved: $127-253 per case**
 - **Better Analysis: All correlations identified**
@@ -63,11 +70,13 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Scenario
 
 **Context:**
+
 - Primary care provider preparing patient for hepatology referral
 - Patient with elevated liver enzymes and imaging findings
 - Need comprehensive summary for specialist
 
 **Documents:**
+
 1. Recent lab results (liver function panel)
 2. Abdominal ultrasound report
 3. Clinical notes from recent visit
@@ -75,6 +84,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Traditional Process
 
 **Time Breakdown:**
+
 - Review documents: 15 minutes
 - Compile findings: 5 minutes
 - Write referral summary: 10 minutes
@@ -82,6 +92,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 30 minutes**
 
 **Challenges:**
+
 - May miss important context
 - Inconsistent summary quality
 - Time-consuming for busy PCP
@@ -89,6 +100,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### With HealthWeave
 
 **Process:**
+
 1. Upload 3 documents (20 seconds)
 2. AI generates comprehensive summary (30 seconds)
 3. Review and customize (1-2 minutes)
@@ -96,12 +108,14 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 2-3 minutes**
 
 **Summary Includes:**
+
 - All relevant findings highlighted
 - Clinical context and correlations
 - Key questions for specialist
 - Recommended workup items
 
 **Value Delivered:**
+
 - **Time Saved: 27-28 minutes (90% reduction)**
 - **Cost Saved: $67-70 per referral**
 - **Better Prepared: Comprehensive context for specialist**
@@ -112,11 +126,13 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Scenario
 
 **Context:**
+
 - Care coordination team preparing patient for discharge
 - 7-day hospital stay with multiple services involved
 - Need comprehensive discharge summary
 
 **Documents:**
+
 1. Admission labs and imaging
 2. Daily progress notes (7 days)
 3. Specialist consultation notes (3 specialists)
@@ -127,6 +143,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Traditional Process
 
 **Time Breakdown:**
+
 - Review all documents: 30-40 minutes
 - Correlate findings: 15-20 minutes
 - Identify ongoing needs: 10 minutes
@@ -135,6 +152,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 70-90 minutes**
 
 **Challenges:**
+
 - Risk of missing important findings
 - Incomplete care coordination
 - Delayed discharge
@@ -143,6 +161,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### With HealthWeave
 
 **Process:**
+
 1. Upload all documents (1 minute)
 2. AI generates comprehensive discharge summary (30 seconds)
 3. Review and finalize (2-3 minutes)
@@ -150,6 +169,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 3-4 minutes**
 
 **Summary Includes:**
+
 - Complete clinical picture from stay
 - All findings and correlations
 - Ongoing care needs identified
@@ -157,6 +177,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 - Medication considerations
 
 **Value Delivered:**
+
 - **Time Saved: 67-86 minutes (95% reduction)**
 - **Cost Saved: $167-215 per discharge**
 - **Better Continuity: Comprehensive care plan**
@@ -168,11 +189,13 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Scenario
 
 **Context:**
+
 - Oncologist reviewing patient with new cancer diagnosis
 - Multiple diagnostic documents from different facilities
 - Need comprehensive staging and treatment planning
 
 **Documents:**
+
 1. Pathology report (biopsy)
 2. CT scans (chest, abdomen, pelvis)
 3. PET scan report
@@ -182,6 +205,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Traditional Process
 
 **Time Breakdown:**
+
 - Review each document: 8-12 minutes × 5 = 40-60 minutes
 - Correlate staging information: 15-20 minutes
 - Synthesize treatment plan: 10-15 minutes
@@ -189,6 +213,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 65-95 minutes**
 
 **Challenges:**
+
 - Critical for accurate staging
 - Risk of missing important findings
 - Time-sensitive decisions
@@ -197,6 +222,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### With HealthWeave
 
 **Process:**
+
 1. Upload all documents (45 seconds)
 2. AI analysis (30 seconds)
 3. Review comprehensive analysis (3-4 minutes)
@@ -204,6 +230,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 4-5 minutes**
 
 **Analysis Includes:**
+
 - Complete staging information
 - All findings correlated
 - Treatment considerations
@@ -211,6 +238,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 - Risk stratification
 
 **Value Delivered:**
+
 - **Time Saved: 60-90 minutes (93% reduction)**
 - **Cost Saved: $150-225 per case**
 - **Better Staging: Comprehensive analysis**
@@ -221,11 +249,13 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Scenario
 
 **Context:**
+
 - Primary care managing patient with multiple chronic conditions
 - Quarterly review of 6 months of documents
 - Need to assess disease progression and adjust treatment
 
 **Documents:**
+
 1. Lab results (6 months, monthly)
 2. Specialist notes (quarterly)
 3. Imaging studies (2 studies)
@@ -235,6 +265,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Traditional Process
 
 **Time Breakdown:**
+
 - Review all documents: 25-35 minutes
 - Identify trends: 10-15 minutes
 - Assess progression: 10 minutes
@@ -243,6 +274,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 55-75 minutes**
 
 **Challenges:**
+
 - Difficult to track trends manually
 - Risk of missing progression
 - Inconsistent monitoring
@@ -250,6 +282,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### With HealthWeave
 
 **Process:**
+
 1. Upload all documents (1 minute)
 2. AI analysis with temporal trends (30 seconds)
 3. Review analysis and trends (2-3 minutes)
@@ -257,12 +290,14 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 3-4 minutes**
 
 **Analysis Includes:**
+
 - Temporal trends identified
 - Disease progression assessment
 - Treatment response evaluation
 - Recommendations for adjustments
 
 **Value Delivered:**
+
 - **Time Saved: 52-71 minutes (94% reduction)**
 - **Cost Saved: $130-177 per review**
 - **Better Monitoring: Trend identification**
@@ -273,11 +308,13 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Scenario
 
 **Context:**
+
 - ED physician receiving patient with complex history
 - Multiple documents from outside facilities
 - Need rapid comprehensive assessment
 
 **Documents:**
+
 1. Recent labs from outside facility
 2. Recent imaging studies
 3. Specialist notes
@@ -286,12 +323,14 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Traditional Process
 
 **Time Breakdown:**
+
 - Review documents: 10-15 minutes
 - Synthesize findings: 5-10 minutes
 
 **Total Time: 15-25 minutes**
 
 **Challenges:**
+
 - Time pressure in ED
 - Risk of missing critical information
 - Delayed decision-making
@@ -299,6 +338,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### With HealthWeave
 
 **Process:**
+
 1. Upload documents (20 seconds)
 2. AI analysis (30 seconds)
 3. Review critical findings (1-2 minutes)
@@ -306,12 +346,14 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Time: 2-3 minutes**
 
 **Analysis Includes:**
+
 - Critical findings highlighted
 - Immediate action items
 - Relevant history synthesized
 - Risk assessment
 
 **Value Delivered:**
+
 - **Time Saved: 13-22 minutes (87% reduction)**
 - **Cost Saved: $32-55 per case**
 - **Faster Decisions: Immediate comprehensive view**
@@ -322,15 +364,18 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 ### Annual Value per Provider
 
 **Assumptions:**
+
 - 100 complex cases/year
 - Average 40 minutes saved per case
 - $150/hour clinician cost
 
 **Time Savings:**
+
 - 100 cases × 40 minutes = 4,000 minutes = 66.7 hours
 - 66.7 hours × $150/hour = **$10,000/year saved**
 
 **Revenue Impact:**
+
 - 2 additional patients/day × 250 days = 500 patients/year
 - 500 patients × $500 revenue = **$250,000/year additional revenue**
 
@@ -343,6 +388,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 **Total Annual Value: $26,000,000**
 
 **ROI:**
+
 - Cost: $240,000/year (enterprise pricing)
 - **ROI: 10,733%**
 
@@ -358,8 +404,7 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 
 ## Related Documentation
 
-* [Value Proposition](Value-Proposition)
-* [Business Planning](Business-Planning)
-* [ROI Analysis](ROI-Analysis)
-* [Architecture](Architecture)
-
+- [Value Proposition](Value-Proposition)
+- [Business Planning](Business-Planning)
+- [ROI Analysis](ROI-Analysis)
+- [Architecture](Architecture)
