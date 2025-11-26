@@ -15,6 +15,7 @@ HealthWeave empowers personal advocacy by providing healthcare providers and pat
 ## Quick Links
 
 - [Getting Started](Getting-Started)
+- [User Interface](User-Interface)
 - [Architecture Overview](Architecture)
 - [Configuration Guide](Configuration)
 - [Deployment Guide](Deployment)

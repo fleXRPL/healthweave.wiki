@@ -223,13 +223,15 @@ ollama run llama3.2 "Hello, can you analyze medical documents?"
 
 ## Next Steps
 
-1. **Read the Architecture Guide** - Understand how HealthWeave works
-2. **Review Configuration** - Customize for your needs
-3. **Explore the Code** - See how components interact
-4. **Check Operations Guide** - Learn about monitoring and maintenance
+1. **Explore the User Interface** - See what HealthWeave looks like in action
+2. **Read the Architecture Guide** - Understand how HealthWeave works
+3. **Review Configuration** - Customize for your needs
+4. **Explore the Code** - See how components interact
+5. **Check Operations Guide** - Learn about monitoring and maintenance
 
 ## Additional Resources
 
+- [User Interface](User-Interface)
 - [Architecture Overview](Architecture)
 - [Configuration Guide](Configuration)
 - [Development Guide](../docs/DEVELOPMENT.md)

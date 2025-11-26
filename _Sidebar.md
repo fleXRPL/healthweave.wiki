@@ -4,6 +4,7 @@
 
 - [Quick Start](Quick-Start)
 - [Getting Started](Getting-Started)
+- [User Interface](User-Interface)
 - [MVP Definition](MVP-Definition)
 
 ### About HealthWeave
