@@ -12,7 +12,7 @@ The Bedrock service provides:
 
 ## Architecture
 
-```
+```bash
 Document Analysis Request
     │
     ├─→ AWS Bedrock (Claude) ──┐

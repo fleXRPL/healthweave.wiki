@@ -14,6 +14,8 @@
 ### Documentation
 
 - [Architecture](Architecture)
+  - [Architecture Diagram (Mermaid)](architecture-diagram-mermaid)
+  - [Architecture Diagram (All Versions)](architecture-diagram-all-versions)
 - [Configuration](Configuration)
 - [Operations](Operations)
 - [Deployment](Deployment)

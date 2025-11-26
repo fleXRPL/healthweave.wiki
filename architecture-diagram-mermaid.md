@@ -182,7 +182,7 @@ This architecture creates defensible IP because:
 
 ### Prompt Architecture
 
-```
+```bash
 System Prompt (Specialty-Specific)
 ├── Domain Knowledge Base
 │   ├── Medical terminology
@@ -204,7 +204,7 @@ System Prompt (Specialty-Specific)
 
 ### Synthesis Process
 
-```
+```text
 1. Document Parsing
    → Extract structured data from medical documents
 

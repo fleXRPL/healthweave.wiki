@@ -2,9 +2,13 @@
 
 HealthWeave is built with a modern, scalable architecture designed for HIPAA compliance and clinical accuracy.
 
+## Visual Architecture Diagram
+
+![HealthWeave Architecture](healthweave-medical-synthesis-architecture.png)
+
 ## System Overview
 
-```
+```bash
 ┌─────────────────────────────────────────────────────────────┐
 │                    Frontend (Next.js)                       │
 │                                                             │
@@ -21,11 +25,11 @@ HealthWeave is built with a modern, scalable architecture designed for HIPAA com
 │  • Analysis Orchestration                                   │
 │  • Report Generation                                        │
 │  • Audit Logging                                            │
-└──────┬────────┬────────┬────────┬────────┬─────────────────┘
+└──────┬────────┬────────┬────────┬────────┬──────────────────┘
        │        │        │        │        │
        ▼        ▼        ▼        ▼        ▼
     ┌──────┐┌────────┐┌────────┐┌────────┐┌──────┐
-    │  S3  ││Bedrock ││DynamoDB││Cognito││ Logs │
+    │  S3  ││Bedrock ││DynamoDB││Cognito ││ Logs │
     │      ││(Claude)││        ││        ││      │
     └──────┘└────────┘└────────┘└────────┘└──────┘
 ```
@@ -104,30 +108,31 @@ HealthWeave is built with a modern, scalable architecture designed for HIPAA com
 
 1. **Upload Phase**
 
-   ```
+   ```bash
    User → Frontend → Backend API → S3 Storage
    ```
 
-2. **Extraction Phase**
+2. **Extrabashction Phase**
 
-   ```
+   ```bash
    S3 → Storage Service → Text Extraction → Document Contents Map
    ```
 
 3. **Analysis Phase**
 
-   ```
+   ```bash
    Document Contents + Patient Context → Bedrock Service → Claude AI → Analysis Text
    ```
 
 4. **Report Generation Phase**
 
-   ```
+   ```bash
    Analysis Text → Report Service → Structured Report → DynamoDB
    ```
 
 5. **Response Phase**
-   ```
+
+   ```bash
    Structured Report → Backend API → Frontend → User Display
    ```
 
@@ -255,6 +260,13 @@ HealthWeave is built with a modern, scalable architecture designed for HIPAA com
 3. **Caching Layer**: Redis for frequently accessed reports
 4. **CDN**: CloudFront for global content delivery
 5. **Monitoring**: CloudWatch, X-Ray for observability
+
+## Visual Architecture Diagrams
+
+For detailed visual representations of the HealthWeave architecture:
+
+- **[Architecture Diagram (Mermaid)](architecture-diagram-mermaid)** - Interactive Mermaid diagram showing the medical synthesis architecture with specialized prompts and cross-specialty analysis
+- **[Architecture Diagram (All Versions)](architecture-diagram-all-versions)** - Multiple diagram formats including ASCII, presentation slides, and print-friendly versions for different audiences
 
 ## Related Documentation
 

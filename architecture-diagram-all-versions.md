@@ -1,15 +1,19 @@
 # HealthWeave Architecture: Simplified Presentation Version
 
+## Visual Architecture Diagram
+
+![HealthWeave Architecture](healthweave-medical-synthesis-architecture.png)
+
 ## ASCII Diagram (for documentation/emails)
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                    HEALTHWEAVE MEDICAL SYNTHESIS                         │
-│                   From Fragments to Comprehensive Care                   │
+│                    HEALTHWEAVE MEDICAL SYNTHESIS                        │
+│                   From Fragments to Comprehensive Care                  │
 └─────────────────────────────────────────────────────────────────────────┘
 
 INPUT LAYER              PROMPT LAYER                 SYNTHESIS          OUTPUT LAYER
-════════════            ════════════                 ═════════          ════════════
+════════════             ════════════                 ═════════          ════════════
 
 ┌──────────┐            ┌──────────────┐                              ┌─────────────┐
 │ Lab      │───────────▶│  Genetic     │                              │ Executive   │
@@ -83,15 +87,15 @@ HEALTHWEAVE: COMPREHENSIVE SYNTHESIS
       │                     │                     │
       └─────────────────────┴─────────────────────┘
                             │
-                    ┌───────▼───────┐
-                    │  AI SYNTHESIS │
-                    │     ENGINE    │
-                    └───────┬───────┘
+                    ┌───────▼────────┐
+                    │  AI SYNTHESIS  │
+                    │     ENGINE     │
+                    └───────┬────────┘
                             │
-                    ┌───────▼───────┐
-                    │  COMPREHENSIVE│
-                    │   ASSESSMENT  │
-                    └───────────────┘
+                    ┌───────▼────────┐
+                    │  COMPREHENSIVE │
+                    │   ASSESSMENT   │
+                    └────────────────┘
                             │
                     ↓ Clear Understanding
                     ↓ Actionable Insights
@@ -147,21 +151,21 @@ BEFORE HEALTHWEAVE:
 
 
 WITH HEALTHWEAVE:
-┌─────────────────┐         ┌──────────────────┐         ┌──────────────┐
-│ Genetic Test    │    →    │ HealthWeave      │    →    │ Counselor    │
-│ Result          │         │ AI Analysis      │         │ Review       │
-│                 │         │                  │         │ (30 min)     │
-│                 │         │ • ACMG Standards │         │              │
-└─────────────────┘         │ • ClinVar Lookup │         └──────────────┘
-                            │ • Literature Cite│                 │
-                            │ • Family Impact  │                 ▼
-                            │ • Patient Summary│            [Patient]
-                            └──────────────────┘
+┌─────────────────┐         ┌───────────────────┐         ┌──────────────┐
+│ Genetic Test    │    →    │ HealthWeave       │    →    │ Counselor    │
+│ Result          │         │ AI Analysis       │         │ Review       │
+│                 │         │                   │         │ (30 min)     │
+│                 │         │ • ACMG Standards  │         │              │
+└─────────────────┘         │ • ClinVar Lookup  │         └──────────────┘
+                            │ • Literature Cite │                 │
+                            │ • Family Impact   │                 ▼
+                            │ • Patient Summary │             [Patient]
+                            └───────────────────┘
                                     ▼
-                            ┌──────────────────┐
-                            │ Pre-Generated    │
-                            │ Patient Summary  │
-                            └──────────────────┘
+                            ┌───────────────────┐
+                            │ Pre-Generated     │
+                            │ Patient Summary   │
+                            └───────────────────┘
 
 TIME SAVED: 90 minutes per complex report
 QUALITY: 94% concordance with counselor interpretation
@@ -213,42 +217,42 @@ PATIENT EXPERIENCE: Receives clear summary immediately
 For handouts or printed materials:
 
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║           HEALTHWEAVE MEDICAL SYNTHESIS ARCHITECTURE         ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  INPUT          SPECIALIZED          SYNTHESIS    OUTPUT     ║
-║  DOCS     →     PROMPTS        →     ENGINE    →  REPORT     ║
-║                                                              ║
-║  ┌───────┐       ┌──────────┐         ┌─────────┐  ┌────────┐║
-║  │ Lab   │       │ Genetic  │         │   AI    │  │Summary │║
-║  │Results|       │ Counsel  │────┐    │ SYNTH   │  │        │║
-║  └───────┘       └──────────┘    │    │ ENGINE  │  ├────────┤║
-║                                  ├───▶│         │  │Finding │║
-║  ┌───────┐       ┌──────────┐    │    │Cross-   │  │        │║
-║  │Genetic|       | Cardiac  │────┤    │Specialty│─▶├────────┤║
-║  │Report │       │          │    │    │Analysis │  │Meds    │║
-║  └───────┘       └──────────┘    │    │         │  │        │║
-║                                  │    │Pattern  │  ├────────┤║
-║  ┌────────┐      ┌──────────┐    │    │Detect   │  │Recomm  │║
-║  │Clinical|      │ Oncology │────┤    │         │  │        │║
-║  │Notes   │      │          │    │    └─────────┘  └────────┘║
-║  └────────┘      └──────────┘    │                           ║
-║                                  │                           ║
-║  ┌───────┐       ┌──────────┐    │                           ║
-║  │Family │       │ Pharmaco │────┘                           ║
-║  │History|       │genomics  │                                ║
-║  └───────┘       └──────────┘                                ║
-║                                                              ║
-║                 [+ More Specialty Prompts]                   ║
-║                                                              ║
-╠══════════════════════════════════════════════════════════════╣
-║  THE COMPETITIVE ADVANTAGE:                                  ║
-║  → 20+ Specialized Medical Prompts (Growing)                 ║
-║  → 94% Accuracy vs Specialist Interpretation                 ║
-║  → Cross-Specialty Synthesis No Competitor Has               ║
-║  → Validated on Real Complex Medical Cases                   ║
-╚══════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════╗
+║           HEALTHWEAVE MEDICAL SYNTHESIS ARCHITECTURE             ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  INPUT          SPECIALIZED          SYNTHESIS    OUTPUT         ║
+║  DOCS     →     PROMPTS        →     ENGINE    →  REPORT         ║
+║                                                                  ║
+║  ┌────────┐       ┌──────────┐          ┌──────────┐  ┌────────┐ ║
+║  │ Lab    │       │ Genetic  │          │   AI     │  │Summary │ ║
+║  │Results |       │ Counsel  │─────┐    │ SYNTH    │  │        │ ║
+║  └────────┘       └──────────┘     │    │ ENGINE   │  ├────────┤ ║
+║                                    ├───▶│          │  │Finding │ ║
+║  ┌────────┐       ┌──────────┐     │    │Cross-    │  │        │ ║
+║  │Genetic |       | Cardiac  │─────┤    │Specialty │─▶├────────┤ ║
+║  │Report  │       │          │     │    │Analysis  │  │Meds    │ ║
+║  └────────┘       └──────────┘     │    │          │  │        │ ║
+║                                    │    │Pattern   │  ├────────┤ ║
+║  ┌─────────┐      ┌──────────┐     │    │Detect    │  │Recomm  │ ║
+║  │Clinical |      │ Oncology │─────┤    │          │  │        │ ║
+║  │Notes    │      │          │     │    └──────────┘  └────────┘ ║
+║  └─────────┘      └──────────┘     │                             ║
+║                                    │                             ║
+║  ┌─────────┐       ┌──────────┐    │                             ║
+║  │Family   │       │ Pharmaco │────┘                             ║
+║  │History  |       │genomics  │                                  ║
+║  └─────────┘       └──────────┘                                  ║
+║                                                                  ║
+║                 [+ More Specialty Prompts]                       ║
+║                                                                  ║
+╠══════════════════════════════════════════════════════════════════╣
+║  THE COMPETITIVE ADVANTAGE:                                      ║
+║  → 20+ Specialized Medical Prompts (Growing)                     ║
+║  → 94% Accuracy vs Specialist Interpretation                     ║
+║  → Cross-Specialty Synthesis No Competitor Has                   ║
+║  → Validated on Real Complex Medical Cases                       ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
 ---
