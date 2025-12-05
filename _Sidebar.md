@@ -26,6 +26,7 @@
 - [AI Decision Engine](AI-Decision-Engine)
 - [Bedrock Integration](Bedrock-Integration)
 - [Local LLM Selection Guide](Local-LLM-Selection-Guide)
+- [Local Model Testing Journey](Local-Model-Testing-Journey)
 
 ### Technical Guides
 
