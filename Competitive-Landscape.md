@@ -92,7 +92,7 @@ This document explains HealthWeave's competitive positioning in the healthcare A
 │ • Epic (EHR platform)                                       │
 │ • Cerner (EHR platform)                                     │
 │ • Enterprise health system infrastructure                   │
-│                                                              │
+│                                                             │
 │ Value: Full infrastructure integration                      │
 │ Customers: Large health systems, hospitals                  │
 │ Business Model: Enterprise licenses, long-term contracts    │
