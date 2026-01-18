@@ -101,7 +101,7 @@ The problem HealthWeave solves affects millions:
 
 **Profile:**
 
-- Companies providing genetic testing (Baylor Genetics, Invitae, Myriad, etc.)
+- Companies providing genetic testing (Invitae, Myriad, LabCorp, Quest, etc.)
 - Need to add value beyond raw test results
 - Want to improve referring physician satisfaction
 - Seeking to enhance patient portal capabilities
@@ -357,9 +357,9 @@ Seriously—there is no direct competitor doing comprehensive, AI-powered health
 
 ### Phase 1: Founder-Led Validation (Months 1-6)
 
-**Baylor Genetics Internal Pilot**
+**Internal Pilot with Genetic Testing Lab Partner**
 
-**Objective:** Validate with genetic reports at founder's employer
+**Objective:** Validate with genetic reports from partner lab
 
 **Approach:**
 
@@ -385,7 +385,7 @@ Seriously—there is no direct competitor doing comprehensive, AI-powered health
 
 **Genetic Testing Companies (Primary Focus)**
 
-- Baylor Genetics (internal advantage)
+- Partner genetic testing lab (initial advantage)
 - Invitae, Myriad, GeneDx (reach out)
 - Position as "patient engagement enhancement"
 - Pilot: 100 reports processed, measure NPS
@@ -525,7 +525,7 @@ Partner with a genetic testing company:
 - Reduced capital needs
 - Faster path to scale
 
-**Example:** Baylor Genetics becomes distribution partner and investor
+**Example:** Genetic testing lab becomes distribution partner and investor
 
 ---
 
@@ -620,7 +620,7 @@ Partner with a genetic testing company:
 
 ## The Ask
 
-**For Internal Validation (Baylor Genetics):**
+**For Internal Validation (Genetic Testing Lab Partner):**
 
 - Access to 20 anonymized genetic reports
 - Time from 2-3 genetic counselors for feedback

@@ -49,4 +49,6 @@
 - [Use Cases](Use-Cases)
 - [ROI Analysis](ROI-Analysis)
 - [Clinical Validation](Clinical-Validation)
-- [Baylor Genetics Executive Summary](Baylor-Genetics-Executive-Summary)
+- [Competitive Landscape](Competitive-Landscape)
+- [HealthWeave One Sheet](HealthWeave-One-Sheet-Updated)
+- [Executive Summary](Baylor-Genetics-Executive-Summary)

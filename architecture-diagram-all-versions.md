@@ -71,7 +71,7 @@ HEALTHCARE TODAY: FRAGMENTED
                             │
                       [Patient]
                     ↓ Confused
-                    ↓ Overwhelmed  
+                    ↓ Overwhelmed
                     ↓ Missed Connections
 ```
 
@@ -131,7 +131,7 @@ COMPETITORS                     HEALTHWEAVE
                             THE PROMPT IS THE PRODUCT
 ```
 
-## For Baylor Genetics Presentation
+## For Genetic Testing Lab Presentation
 
 ### Genetic Report Focus Version
 

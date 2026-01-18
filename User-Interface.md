@@ -35,15 +35,15 @@ The AI synthesis engine generates comprehensive clinical insights, including:
 
 ![AI Rendering 1](images/AI-rendering-1.png)
 
-*Example of comprehensive clinical analysis with cross-specialty findings*
+_Example of comprehensive clinical analysis with cross-specialty findings_
 
 ![AI Rendering 2](images/AI-rendering-2.png)
 
-*Detailed medication analysis and interaction assessment*
+_Detailed medication analysis and interaction assessment_
 
 ![AI Rendering 3](images/AI-rendering-3.png)
 
-*Clinical recommendations and surveillance planning*
+_Clinical recommendations and surveillance planning_
 
 ## System Architecture Views
 
@@ -80,4 +80,3 @@ The backend API handles document processing, AI analysis orchestration, and repo
 For technical details about the architecture, see [Architecture](Architecture).
 
 For setup instructions, see [Getting Started](Getting-Started).
-

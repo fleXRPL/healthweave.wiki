@@ -208,7 +208,7 @@ HealthWeave's development was validated through:
 
 **2. Domain Expertise**
 
-- Built by someone with healthcare industry knowledge (Baylor Genetics)
+- Built by someone with healthcare industry knowledge
 - Informed by understanding of clinical workflows
 - Designed with HIPAA compliance from inception
 

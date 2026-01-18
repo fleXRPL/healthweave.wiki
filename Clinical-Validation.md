@@ -323,7 +323,7 @@ Compared HealthWeave output to specialist interpretations:
 
 ### Planned Validation Studies
 
-**Phase 1: Internal Pilot (Baylor Genetics)**
+**Phase 1: Internal Pilot (Genetic Testing Lab Partner)**
 
 - 20 patients with genetic testing results
 - Genetic counselor review of AI synthesis
