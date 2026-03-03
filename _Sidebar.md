@@ -15,6 +15,7 @@
 ### Documentation
 
 - [Architecture](Architecture)
+  - [Local-First Architecture](HealthWeave-Local-First-Architecture)
   - [Architecture Diagram (Mermaid)](architecture-diagram-mermaid)
   - [Architecture Diagram (All Versions)](architecture-diagram-all-versions)
 - [Configuration](Configuration)

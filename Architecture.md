@@ -261,6 +261,14 @@ HealthWeave is built with a modern, scalable architecture designed for HIPAA com
 4. **CDN**: CloudFront for global content delivery
 5. **Monitoring**: CloudWatch, X-Ray for observability
 
+## Local-First Architecture Pivot
+
+In addition to the original AWS-hosted design documented above, HealthWeave is evolving toward a **local-first, client-sovereign architecture** where the user’s device is the authoritative data store and AI models act as a stateless reasoning layer.
+
+For details on this direction, including HIPAA implications, competitive positioning, and the iOS implementation path, see:
+
+- **[HealthWeave Local-First Architecture](HealthWeave-Local-First-Architecture)**
+
 ## Visual Architecture Diagrams
 
 For detailed visual representations of the HealthWeave architecture:

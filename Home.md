@@ -17,6 +17,7 @@ HealthWeave empowers personal advocacy by providing healthcare providers and pat
 - [Getting Started](Getting-Started)
 - [User Interface](User-Interface)
 - [Architecture Overview](Architecture)
+- [Local-First Architecture](HealthWeave-Local-First-Architecture)
 - [Configuration Guide](Configuration)
 - [Deployment Guide](Deployment)
 - [Operations Guide](Operations)
