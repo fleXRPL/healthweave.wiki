@@ -73,10 +73,6 @@ flowchart LR
         CLAUDE[Claude / AI model]
     end
 
-    subgraph UserCloud
-        ICLOUD[User cloud storage]
-    end
-
     HK --> APP
     DOCS --> APP
     REPORTS --> APP
@@ -85,7 +81,6 @@ flowchart LR
     CLAUDE -->|Analysis| APP
 
     APP --> REPORTS
-    REPORTS <--> ICLOUD
 ```
 
 ## iOS Implementation Path
