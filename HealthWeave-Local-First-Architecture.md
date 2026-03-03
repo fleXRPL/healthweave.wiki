@@ -62,34 +62,29 @@ Claude operates as a **stateless reasoning engine**: the application supplies co
 
 ```mermaid
 flowchart LR
-    subgraph UserDevice["User device (authoritative data store)"]
-        HK[Health data (HealthKit / local)]
-        DOCS[Local documents (PDFs, notes)]
+    subgraph UserDevice
+        HK[Health data on device]
+        DOCS[Local documents]
         APP[HealthWeave app]
-        REPORTS[Local reports and annotations]
+        REPORTS[Local reports]
     end
 
-    subgraph AICloud["AI reasoning (stateless)"]
-        CLAUDE[Claude or other model]
+    subgraph AICloud
+        CLAUDE[Claude / AI model]
     end
 
-    subgraph UserCloud["User-controlled cloud (optional)"]
-        ICLOUD[iCloud / CloudKit / Drive]
+    subgraph UserCloud
+        ICLOUD[User cloud storage]
     end
 
-    %% Data assembly on device
     HK --> APP
     DOCS --> APP
     REPORTS --> APP
 
-    %% Prompt construction and call
-    APP -->|Prompt with minimal PHI| CLAUDE
-    CLAUDE -->|Analysis response| APP
+    APP -->|Prompt| CLAUDE
+    CLAUDE -->|Analysis| APP
 
-    %% Local output
     APP --> REPORTS
-
-    %% Optional sync (user-controlled)
     REPORTS <--> ICLOUD
 ```
 
