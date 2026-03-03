@@ -62,25 +62,19 @@ Claude operates as a **stateless reasoning engine**: the application supplies co
 
 ```mermaid
 flowchart LR
-    %% Style groups
-    classDef device fill:#E3F2FD,stroke:#1565C0,stroke-width:1px,color:#0D47A1;
-    classDef service fill:#F1F8E9,stroke:#558B2F,stroke-width:1px,color:#33691E;
-    classDef external fill:#FFF3E0,stroke:#EF6C00,stroke-width:1px,color:#E65100;
-    classDef storage fill:#F3E5F5,stroke:#6A1B9A,stroke-width:1px,color:#4A148C;
-
-    subgraph UserDevice["User Device (Authoritative Data Store)"]
-        HK[Health Data (HealthKit / Google Fit / Local DB)]:::storage
-        DOCS[Local Documents (PDFs, Notes)]:::storage
-        APP[HealthWeave App<br/>(SwiftUI / Web Client)]:::device
-        REPORTS[Local Reports & Annotations<br/>(PDF, cached insights)]:::storage
+    subgraph UserDevice["User device (authoritative data store)"]
+        HK[Health data (HealthKit / local)]
+        DOCS[Local documents (PDFs, notes)]
+        APP[HealthWeave app]
+        REPORTS[Local reports and annotations]
     end
 
-    subgraph AICloud["AI Reasoning (Stateless)"]
-        CLAUDE[Claude / Other Model<br/>(Anthropic API, zero-retention)]:::service
+    subgraph AICloud["AI reasoning (stateless)"]
+        CLAUDE[Claude or other model]
     end
 
-    subgraph UserCloud["User-Controlled Cloud (Optional)"]
-        ICLOUD[iCloud / CloudKit / Drive<br/>(User's own account)]:::external
+    subgraph UserCloud["User-controlled cloud (optional)"]
+        ICLOUD[iCloud / CloudKit / Drive]
     end
 
     %% Data assembly on device
@@ -89,20 +83,14 @@ flowchart LR
     REPORTS --> APP
 
     %% Prompt construction and call
-    APP -->|Constructs minimal‑PHI prompt| PROMPT[(Prompt Payload)]:::service
-    PROMPT -->|HTTPS (zero‑retention)| CLAUDE
+    APP -->|Prompt with minimal PHI| CLAUDE
     CLAUDE -->|Analysis response| APP
 
     %% Local output
-    APP -->|Render insights| REPORTS
+    APP --> REPORTS
 
     %% Optional sync (user-controlled)
     REPORTS <--> ICLOUD
-
-    %% Notes
-    class UserDevice device;
-    class AICloud service;
-    class UserCloud external;
 ```
 
 ## iOS Implementation Path
