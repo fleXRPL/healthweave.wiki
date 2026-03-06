@@ -67,9 +67,20 @@ The backend API handles document processing, AI analysis orchestration, and repo
 4. **Review Results**: Comprehensive analysis displayed with actionable insights
 5. **Download Report**: Generate and download a professional PDF report
 
+## Local-Only / Privacy Mode
+
+Privacy-conscious users can enable **Local-only analysis** before submitting documents. When enabled:
+
+- Analysis runs entirely using Ollama on the device or local server
+- No data is sent to AWS Bedrock or cloud AI services
+- Requires [Ollama](https://ollama.ai) to be installed and running locally
+
+The option appears as a checkbox on the upload form: *"Local-only analysis (Privacy mode)"* with the explanation: *"Analyze entirely on this device using Ollama. No data is sent to AWS or cloud AI services."*
+
 ## Key Interface Features
 
 - **Drag-and-Drop Upload**: Easy document submission
+- **Local-Only / Privacy Mode**: Optional toggle for analysis without cloud AI (Ollama only)
 - **Real-Time Progress**: Visual feedback during analysis
 - **Structured Results**: Organized display of clinical findings
 - **PDF Export**: Professional report generation

@@ -63,6 +63,10 @@ COGNITO_CLIENT_ID=xxxxxxxxxxxxx
 ANTHROPIC_API_KEY=sk-ant-xxxxx  # For direct API fallback
 ```
 
+#### Local-Only / Privacy Mode
+
+Users can enable **Local-only analysis** in the UI. When selected, the backend skips AWS Bedrock and Anthropic and uses [Ollama](https://ollama.ai) only. No AI request data is sent to cloud services. Requires Ollama running locally (e.g. `ollama serve`). See [User Interface](User-Interface#local-only--privacy-mode) for details.
+
 ### Frontend Configuration
 
 ```env

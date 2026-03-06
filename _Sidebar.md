@@ -26,6 +26,7 @@
 
 - [AI Decision Engine](AI-Decision-Engine)
 - [Bedrock Integration](Bedrock-Integration)
+- [Local-Only / Privacy Mode](User-Interface#local-only--privacy-mode)
 - [Local LLM Selection Guide](Local-LLM-Selection-Guide)
 - [Local Model Testing Journey](Local-Model-Testing-Journey)
 
