@@ -77,13 +77,21 @@ Privacy-conscious users can enable **Local-only analysis** before submitting doc
 
 The option appears as a checkbox on the upload form: *"Local-only analysis (Privacy mode)"* with the explanation: *"Analyze entirely on this device using Ollama. No data is sent to AWS or cloud AI services."*
 
+## Report History
+
+The **Past Reports** button (top-right of the header) opens a list of all previous analyses. From there you can reopen any past report or download its PDF without re-uploading documents.
+
+See [Report History](Report-History) for full details.
+
 ## Key Interface Features
 
 - **Drag-and-Drop Upload**: Easy document submission
+- **Saved Patient Context**: Patient context is saved per user and pre-filled automatically on return visits
 - **Local-Only / Privacy Mode**: Optional toggle for analysis without cloud AI (Ollama only)
 - **Real-Time Progress**: Visual feedback during analysis
 - **Structured Results**: Organized display of clinical findings
 - **PDF Export**: Professional report generation
+- **Report History**: Browse, view, and download past analyses from the header
 - **Responsive Design**: Works on desktop and mobile devices
 
 ---
