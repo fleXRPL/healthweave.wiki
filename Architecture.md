@@ -278,6 +278,7 @@ For detailed visual representations of the HealthWeave architecture:
 
 ## Related Documentation
 
+- [Runtime Architecture (Ports & Services)](Runtime-Architecture) – Port 3000 vs 4000, Docker Compose, and sidecar Ollama
 - [Configuration Guide](Configuration)
 - [AWS Integration](AWS-Integration)
 - [Bedrock Integration](Bedrock-Integration)

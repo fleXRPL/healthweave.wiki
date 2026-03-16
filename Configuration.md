@@ -63,9 +63,26 @@ COGNITO_CLIENT_ID=xxxxxxxxxxxxx
 ANTHROPIC_API_KEY=sk-ant-xxxxx  # For direct API fallback
 ```
 
-#### Local-Only / Privacy Mode
+#### AI Mode and Local LLM
 
-Users can enable **Local-only analysis** in the UI. When selected, the backend skips AWS Bedrock and Anthropic and uses [Ollama](https://ollama.ai) only. No AI request data is sent to cloud services. Requires Ollama running locally (e.g. `ollama serve`). See [User Interface](User-Interface#local-only--privacy-mode) for details.
+- **`AI_MODE`** – Controls where analysis runs. Values:
+  - `cloud` (default): Bedrock → Anthropic fallback → Ollama fallback. UI can still request local-only per run.
+  - `local`: All analysis uses Ollama only; Bedrock/Anthropic are never called.
+  - `auto`: Same as cloud (reserved for future per-request routing).
+- **Local capability tiers:** At startup the backend detects host RAM and CPU and picks a tier (low / medium / high). Each tier has default limits and a recommended Ollama model. M1 Max 32GB maps to **medium**.
+- **Env overrides for local LLM:**
+  - `OLLAMA_BASE_URL` – Ollama API base (default `http://localhost:11434`). In Docker, use `http://host.docker.internal:11434` so the container talks to Ollama on the host (sidecar pattern).
+  - `OLLAMA_MODEL` – Override tier default (e.g. `llama3:8b-instruct-q8_0`, `mistral:latest`).
+  - `OLLAMA_NUM_CTX` – Context length in tokens (e.g. `8192`). Lower values reduce memory use and crash risk on 32GB machines.
+  - `LOCAL_LLM_TIER_OVERRIDE` – Force tier: `low` | `medium` | `high` (skips auto-detection).
+
+**Sidecar deployment (recommended for local):** Run Ollama on the host (e.g. `ollama serve`). Run the HealthWeave backend in Docker with `OLLAMA_BASE_URL=http://host.docker.internal:11434`. The host’s GPU (e.g. Metal on Mac) is used by Ollama; the container only sends HTTP requests.
+
+**Resource limits (local mode):** Per-run limits (max documents, max total bytes, context cap) are enforced to avoid OOM/kernel panics. Limits depend on tier; see startup logs for the active profile. Optional ops tip for macOS 32GB: `sudo sysctl iogpu.wired_limit_mb=28672` can reduce hard-freeze risk when using larger models (use at your own risk).
+
+#### Local-Only / Privacy Mode (UI)
+
+Users can enable **Local-only analysis** in the UI. When selected, the backend uses [Ollama](https://ollama.ai) only for that run (subject to the limits above). See [User Interface](User-Interface#local-only--privacy-mode) for details.
 
 ### Frontend Configuration
 

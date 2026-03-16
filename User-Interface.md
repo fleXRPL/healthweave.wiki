@@ -77,6 +77,8 @@ Privacy-conscious users can enable **Local-only analysis** before submitting doc
 
 The option appears as a checkbox on the upload form: *"Local-only analysis (Privacy mode)"* with the explanation: *"Analyze entirely on this device using Ollama. No data is sent to AWS or cloud AI services."*
 
+**Resource limits:** The backend detects your machine’s capability (RAM/CPU) and applies safe limits for local runs: maximum number of documents, total upload size, and context length. If you hit a limit, the app will ask you to use fewer or shorter documents or to switch to cloud analysis. Only one local-only analysis runs at a time to avoid overloading the machine. See [Configuration](Configuration#ai-mode-and-local-llm) for tier behavior and optional env overrides.
+
 ## Report History
 
 The **Past Reports** button (top-right of the header) opens a list of all previous analyses. From there you can reopen any past report or download its PDF without re-uploading documents.
