@@ -2,6 +2,8 @@
 
 HealthWeave is built with a modern, scalable architecture designed for HIPAA compliance and clinical accuracy.
 
+> **Architecture direction note:** HealthWeave has two documented architectures. The **cloud-hosted model** (AWS Bedrock, S3, DynamoDB, LocalStack) is the current working backend and the reference implementation for development. The **local-first model** (HealthKit, direct Anthropic API, on-device storage) is the strategic direction for the iOS implementation and future privacy-first deployments. When reading this page, the primary architecture described is the cloud-hosted model. See [HealthWeave Local-First Architecture](HealthWeave-Local-First-Architecture) for the iOS/local-first path.
+
 ## Visual Architecture Diagram
 
 ![HealthWeave Architecture](healthweave-medical-synthesis-architecture.png)
@@ -40,7 +42,7 @@ HealthWeave is built with a modern, scalable architecture designed for HIPAA com
 
 **Technology Stack:**
 
-- Next.js 15 (App Router)
+- Next.js 16 (App Router)
 - React 19
 - TypeScript
 - Tailwind CSS
@@ -112,7 +114,7 @@ HealthWeave is built with a modern, scalable architecture designed for HIPAA com
    User → Frontend → Backend API → S3 Storage
    ```
 
-2. **Extrabashction Phase**
+2. **Extraction Phase**
 
    ```bash
    S3 → Storage Service → Text Extraction → Document Contents Map

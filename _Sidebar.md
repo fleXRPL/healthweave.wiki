@@ -34,6 +34,7 @@
 
 ### Technical Guides
 
+- [API Reference](API-Reference)
 - [AWS Integration](AWS-Integration)
 
 ### Operations

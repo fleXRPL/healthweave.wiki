@@ -1,238 +1,229 @@
 # Getting Started
 
-Welcome to HealthWeave! This guide will help you get up and running quickly.
+HealthWeave synthesizes the whole patient — correlating findings across specialties, identifying connections that fall through the cracks of fragmented care, and generating doctor-ready reports in minutes instead of hours.
 
-## Quick Start
+This guide gets you running locally so you can see that synthesis in action against your own documents.
 
-The fastest way to get HealthWeave running locally:
+> **Architecture note:** The development environment uses the cloud-hosted path (LocalStack + Ollama). If you're building the iOS local-first implementation, see [HealthWeave Local-First Architecture](HealthWeave-Local-First-Architecture) for that path.
 
-```bash
-# 1. Start LocalStack (AWS emulation)
-docker-compose up -d
-
-# 2. Install dependencies
-cd backend && npm install
-cd ../frontend && npm install
-
-# 3. Start backend (Terminal 1)
-cd backend && npm run dev
-
-# 4. Start frontend (Terminal 2)
-cd frontend && npm run dev
-```
-
-Access the application:
-
-- **Frontend**: http://localhost:3000
-- **Backend API**: http://localhost:4000
-- **LocalStack**: http://localhost:4566
+---
 
 ## Prerequisites
 
-- **Node.js 18+** - [Download](https://nodejs.org/)
-- **Docker Desktop** - [Download](https://www.docker.com/products/docker-desktop)
-- **Ollama** - [Download](https://ollama.ai) - For local AI model
-- **Git** - For cloning the repository
+Before you start, you'll need:
 
-## First Steps
+- **Node.js 18+** — [Download](https://nodejs.org/)
+- **Docker Desktop** — [Download](https://www.docker.com/products/docker-desktop) — runs LocalStack, which emulates AWS services locally at no cost
+- **Ollama** — [Download](https://ollama.ai) — runs the local AI model (your documents never leave your machine in development)
+- **Git**
 
-1. **Clone the Repository**
+---
 
-   ```bash
-   git clone <repository-url>
-   cd healthweave
-   ```
+## Quick Start
 
-2. **Install Ollama**
+```bash
+# 1. Clone the repository
+git clone https://github.com/fleXRPL/healthweave.git
+cd healthweave
 
-   Ollama provides the local AI model (Llama 3.2) used for document analysis in development.
+# 2. Start LocalStack (AWS emulation — S3, DynamoDB)
+docker compose up -d
 
-   ```bash
-   # macOS/Linux - Install Ollama
-   curl -fsSL https://ollama.ai/install.sh | sh
+# 3. Install dependencies
+cd backend && npm install
+cd ../frontend && npm install
 
-   # Or download installer from https://ollama.ai
+# 4. Pull the local AI model (~2GB, one-time download)
+ollama pull llama3.2
 
-   # Pull the required model
-   ollama pull llama3.2
-   ```
+# 5. Start the backend (Terminal 1)
+cd backend && npm run dev
 
-   The first model download may take a few minutes (~2GB). Verify installation:
-
-   ```bash
-   ollama list  # Should show llama3.2
-   ```
-
-3. **Start LocalStack**
-
-   ```bash
-   docker-compose up -d
-   ```
-
-   This starts LocalStack which emulates AWS services locally. The first time may take a few minutes.
-
-4. **Install Dependencies**
-
-   ```bash
-   # Backend
-   cd backend
-   npm install
-
-   # Frontend
-   cd ../frontend
-   npm install
-   ```
-
-5. **Start Development Servers**
-
-   ```bash
-   # Terminal 1 - Backend
-   cd backend
-   npm run dev
-
-   # Terminal 2 - Frontend
-   cd frontend
-   npm run dev
-   ```
-
-6. **Test the Application**
-   - Open http://localhost:3000
-   - Upload a test medical document (PDF, image, or text file)
-   - Add optional patient context
-   - Click "Analyze Documents"
-   - View the AI-generated analysis
-   - Download the PDF report
-
-## Development vs Production
-
-### Development (LocalStack)
-
-**Advantages:**
-
-- ✅ Free - No AWS costs
-- ✅ Fast - Everything runs locally
-- ✅ Offline - Works without internet
-- ✅ Safe - No risk of accidental AWS charges
-
-**Limitations:**
-
-- ⚠️ Uses Ollama/Llama 3.2 model (not Claude)
-- ⚠️ Not HIPAA compliant (for development only)
-- ⚠️ Limited AWS service emulation
-
-**AI Model Flow:**
-
-1. Tries AWS Bedrock (via LocalStack) - usually unavailable
-2. Falls back to Anthropic API (if `ANTHROPIC_API_KEY` set)
-3. Falls back to Ollama (local Llama 3.2) - **This is what you'll use**
-
-**Configuration:**
-
-```env
-AWS_ENDPOINT=http://localhost:4566
-BEDROCK_MODEL_ID=mistral
-NODE_ENV=development
+# 6. Start the frontend (Terminal 2)
+cd frontend && npm run dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000) and upload a medical document to see the synthesis engine in action.
+
+---
+
+## Step-by-Step Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/fleXRPL/healthweave.git
+cd healthweave
+```
+
+### 2. Start LocalStack
+
+LocalStack emulates S3 and DynamoDB locally so you can develop without AWS credentials or costs. Documents you upload in development stay entirely on your machine.
+
+```bash
+docker compose up -d
+```
+
+The first start may take a minute. Verify it's running:
+
+```bash
+docker compose ps
+# localstack should show "running"
+```
+
+### 3. Install Dependencies
+
+HealthWeave has two independent packages — backend and frontend. Install each separately from its directory.
+
+```bash
+# Backend
+cd backend
+npm install
+
+# Frontend
+cd ../frontend
+npm install
+```
+
+### 4. Install and Configure Ollama
+
+In development, HealthWeave uses Ollama to run a local AI model. This means clinical documents you upload during development never leave your machine — which is exactly the point.
+
+```bash
+# Install Ollama (macOS/Linux)
+curl -fsSL https://ollama.ai/install.sh | sh
+
+# Or download from https://ollama.ai
+
+# Pull the required model (~2GB)
+ollama pull llama3.2
+
+# Verify it downloaded
+ollama list  # Should show llama3.2
+```
+
+> **Note on model quality:** The local Llama 3.2 model is suitable for development and testing. Production deployments use Claude via AWS Bedrock — a material step up in clinical reasoning quality. See the [AI Model Selection Guide](Local-LLM-Selection-Guide) for a detailed comparison.
+
+**Alternative:** If you have an Anthropic API key, you can skip Ollama entirely and use the Anthropic API as the development fallback:
+
+```bash
+# Add to backend/.env.development
+ANTHROPIC_API_KEY=sk-ant-...
+```
+
+When set, the fallback chain becomes: Bedrock (unavailable in LocalStack) → Anthropic API → Ollama.
+
+### 5. Start Development Servers
+
+Open two terminal windows:
+
+**Terminal 1 — Backend** (Express API on port 4000):
+
+```bash
+cd backend
+npm run dev
+```
+
+You should see: `Server running on http://localhost:4000`
+
+**Terminal 2 — Frontend** (Next.js on port 3000):
+
+```bash
+cd frontend
+npm run dev
+```
+
+You should see: `Ready on http://localhost:3000`
+
+### 6. Test the Application
+
+1. Open [http://localhost:3000](http://localhost:3000)
+2. Upload one or more medical documents (PDF, image, or text — lab results, clinical notes, imaging reports)
+3. Optionally add patient context in the text field (e.g., "Patient is a 53-year-old with CLL and liver disease")
+4. Click **Analyze Documents**
+5. Review the AI-generated synthesis — key findings, clinical correlations, and evidence-based recommendations
+6. Download the PDF report
+
+The synthesis is where HealthWeave's value lives: not just reading each document in isolation, but identifying the relationships between them.
+
+---
+
+## Development vs. Production
+
+### Development (LocalStack + Ollama)
+
+| | Detail |
+|---|---|
+| AI model | Ollama / Llama 3.2 (local) |
+| Storage | LocalStack (local S3 + DynamoDB emulation) |
+| Cost | Free |
+| HIPAA | Not compliant — for development only |
+| Data | Stays on your machine |
+
+The backend tries Bedrock first (via LocalStack), finds it unavailable, and falls back to Ollama. This is the expected development path.
 
 ### Production (AWS)
 
-**Advantages:**
+| | Detail |
+|---|---|
+| AI model | Claude 3.5 Sonnet via AWS Bedrock |
+| Storage | Real S3 (encrypted) + DynamoDB |
+| HIPAA | Compliant with AWS BAA in place |
+| Auth | AWS Cognito (Planned) |
 
-- ✅ Claude 3.5 Sonnet - Production-grade AI
-- ✅ HIPAA Compliant - With AWS BAA
-- ✅ Scalable - Auto-scaling infrastructure
-- ✅ Full AWS Services - Real S3, DynamoDB, Bedrock
+Production requires an AWS account with Bedrock model access approved and a Bedrock Business Associate Agreement (BAA) for HIPAA. See the [Deployment Guide](Deployment) for the full production setup.
 
-**Requirements:**
-
-- ⚠️ AWS Account with Bedrock access
-- ⚠️ AWS Bedrock BAA (Business Associate Agreement)
-- ⚠️ Production environment configuration
-
-**Configuration:**
-
-```env
-AWS_ENDPOINT=  # Leave empty for real AWS
-BEDROCK_MODEL_ID=anthropic.claude-3-5-sonnet-20241022-v2:0
-NODE_ENV=production
-# Plus: Real Cognito, credentials, etc.
-```
+---
 
 ## Troubleshooting
 
 ### LocalStack won't start
 
 ```bash
-# Check Docker is running
+# Confirm Docker is running
 docker ps
 
 # Restart LocalStack
-docker-compose down
-docker-compose up -d
+docker compose down
+docker compose up -d
 
-# View logs
-docker-compose logs -f localstack
+# Tail logs
+docker compose logs -f localstack
 ```
 
-### Backend connection errors
+### Backend can't connect
 
-- Verify LocalStack is running: `docker-compose ps`
-- Check `AWS_ENDPOINT` in backend `.env.development`
-- Ensure port 4000 is not in use
+- Verify LocalStack is running: `docker compose ps`
+- Check that `AWS_ENDPOINT=http://localhost:4566` is set in `backend/.env.development`
+- Confirm port 4000 is free: `lsof -i :4000`
 
 ### Frontend API errors
 
-- Verify backend is running: `curl http://localhost:4000/health`
-- Check `NEXT_PUBLIC_API_URL` in frontend `.env.local`
-- Check browser console for CORS errors
+- Confirm the backend is running: `curl http://localhost:4000/health`
+- Check that `NEXT_PUBLIC_API_URL=http://localhost:4000` is set in `frontend/.env.local`
+- Check the browser console for CORS errors — verify `CORS_ORIGIN=http://localhost:3000` in the backend env
 
-### Ollama not available
-
-If you see "Ollama is not running" errors:
-
-**Install Ollama:**
+### Ollama not running
 
 ```bash
-# macOS/Linux
-curl -fsSL https://ollama.ai/install.sh | sh
-
-# Or download from https://ollama.ai
-```
-
-**Pull the model:**
-
-```bash
-ollama pull llama3.2
-```
-
-**Verify it's working:**
-
-```bash
-# Check Ollama is running
+# Check if Ollama is installed
 ollama list
 
-# Test the model
-ollama run llama3.2 "Hello, can you analyze medical documents?"
+# Pull the model if missing
+ollama pull llama3.2
 
-# Check Ollama service status
-# On macOS: Check Activity Monitor for "ollama" process
-# On Linux: systemctl status ollama (if installed as service)
+# Start Ollama manually if needed
+ollama serve
 ```
 
-**Alternative:** Set `ANTHROPIC_API_KEY` environment variable to use Anthropic API instead of Ollama.
+If Ollama errors persist, set `ANTHROPIC_API_KEY` in `backend/.env.development` to use the Anthropic API as the dev fallback instead.
+
+---
 
 ## Next Steps
 
-1. **Explore the User Interface** - See what HealthWeave looks like in action
-2. **Read the Architecture Guide** - Understand how HealthWeave works
-3. **Review Configuration** - Customize for your needs
-4. **Explore the Code** - See how components interact
-5. **Check Operations Guide** - Learn about monitoring and maintenance
-
-## Additional Resources
-
-- [User Interface](User-Interface)
-- [Architecture Overview](Architecture)
-- [Configuration Guide](Configuration)
-- [Development Guide](../docs/DEVELOPMENT.md)
-- [Quick Start Guide](../QUICKSTART.md)
+- **[User Interface](User-Interface)** — What the analysis results look like and how to read them
+- **[Architecture](Architecture)** — How the synthesis pipeline works end to end
+- **[Configuration](Configuration)** — All environment variables and local LLM options
+- **[API Reference](API-Reference)** — REST endpoints for integrating or extending the platform
+- **[Local-First Architecture](HealthWeave-Local-First-Architecture)** — The iOS/on-device implementation path

@@ -1,8 +1,12 @@
 # Use Cases
 
-Real-world scenarios where HealthWeave delivers measurable value to healthcare providers and organizations.
+42% of American adults have multiple chronic conditions. They see an average of seven different physicians across their lifetime — each expert in their domain, none with a view of the whole patient. The result is fragmentation: critical connections missed, care duplicated, and patients left to synthesize it themselves.
+
+These are the scenarios where HealthWeave changes that. Each use case is drawn from real clinical workflows, including the founder's own experience navigating four co-occurring conditions across three specialists with no tool to connect the picture.
 
 ## Use Case 1: Complex Multi-Specialty Case Review
+
+This is the scenario HealthWeave was built for. A patient with interconnected conditions whose care is distributed across specialists — each doing excellent work within their domain, but nobody synthesizing the whole picture.
 
 ### Scenario
 
@@ -60,10 +64,10 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 
 **Value Delivered:**
 
-- **Time Saved: 51-101 minutes (95% reduction)**
-- **Cost Saved: $127-253 per case**
-- **Better Analysis: All correlations identified**
-- **Faster Care: Immediate comprehensive view**
+- **Time Saved: 51–101 minutes (85–95% reduction)**
+- **Cost Saved: $50–72 per case at $150/hr clinician cost**
+- **Better Analysis: Cross-specialty correlations identified that manual review misses**
+- **Faster Care: Comprehensive synthesis in minutes, not the next appointment**
 
 ## Use Case 2: Specialist Referral Preparation
 
@@ -394,13 +398,15 @@ Real-world scenarios where HealthWeave delivers measurable value to healthcare p
 
 ## Key Success Factors
 
-### What Makes These Use Cases Successful
+HealthWeave delivers the most value in scenarios with three characteristics:
 
-1. **Multiple Documents**: HealthWeave excels when synthesizing multiple documents
-2. **Complex Cases**: Most valuable for complex, multi-faceted cases
-3. **Time Pressure**: Greatest value when time is critical
-4. **Care Coordination**: Essential for multi-specialty coordination
-5. **Quality Requirements**: Important when comprehensive analysis is critical
+**Multiple documents.** The synthesis engine is built for correlation across sources, not single-document extraction. The more documents, the more connections become visible.
+
+**Complex cases.** Patients with multiple co-occurring conditions are precisely the ones most at risk of falling through coordination gaps — and most likely to benefit from a tool that holds all their data in view simultaneously.
+
+**Time pressure.** Whether an ED physician has 90 seconds or a PCP has 15 minutes for a complex patient, HealthWeave compresses the synthesis work that usually takes an hour or more.
+
+The underlying principle across all these use cases is the same: **specialists treat organs; HealthWeave synthesizes the person.** That coordination gap is where missed diagnoses, medication interactions, and surveillance gaps live — and where HealthWeave intervenes.
 
 ## Related Documentation
 
