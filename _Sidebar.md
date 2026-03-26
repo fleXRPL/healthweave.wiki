@@ -24,6 +24,10 @@
 - [Operations](Operations)
 - [Deployment](Deployment)
 
+### Bundled desktop & releases (vision)
+
+- [Bundled desktop app & GitHub releases](HealthWeave-Bundled-Desktop-App)
+
 ### AI Services
 
 - [AI Decision Engine](AI-Decision-Engine)
